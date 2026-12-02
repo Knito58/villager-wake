@@ -1,18 +1,18 @@
-filename = 'structure-finder-26.3-universal-1.6.1.jar'
+filename = 'structure-finder-26.3-universal-modern-1.7.0.jar'
 name = 'Structure Finder'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'structure-finder-26.3-universal-1.6.1.jar'
+x-prismlauncher-version-number = 'structure-finder-26.3-universal-1.7.0.jar'
 
 [download]
-hash = '0af385db03acc3c6ca3cc0c7a958f32f34bc9c23'
+hash = 'cf56c6dace3b9bef879d19bd3daeadad70af9ee7'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9778498
+file-id = 9852847
 project-id = 1617048

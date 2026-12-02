@@ -1,4 +1,4 @@
-filename = 'improved-happy-ghast-0.6.0+mod.jar'
+filename = 'improved-happy-ghast-0.7.0-mod.jar'
 name = 'Improved Happy Ghast'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
@@ -18,16 +18,16 @@ x-prismlauncher-mc-versions = [
     '26.3'
 ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Improved Happy Ghast 0.6.0'
+x-prismlauncher-version-number = 'Improved Happy Ghast 0.7.0'
 
 [download]
-hash = '46dd2d5a7f77069778f6a2098b708248038ed07d'
+hash = 'de78e17153796421d8f9da30106e7782c8e35ae9'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8899448
+file-id = 9847484
 project-id = 1414156
 
 [[x-prismlauncher-dependencies]]

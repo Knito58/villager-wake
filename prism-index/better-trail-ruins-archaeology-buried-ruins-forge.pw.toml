@@ -1,0 +1,18 @@
+filename = 'bettertrailruins-1.0.0-fabric-26.3.jar'
+name = "TONI's Better Trail Ruins: Archaeology & Buried Ruins (Forge/Fabric)"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'bettertrailruins-1.0.0+fabric-26.3.jar'
+
+[download]
+hash = 'de410c8ab258ce08b0f22484a282aa03ee555833'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9629460
+project-id = 1726654
