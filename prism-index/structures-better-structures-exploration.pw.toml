@@ -1,4 +1,4 @@
-filename = 'Structures-v3.1.jar'
+filename = 'Structures-v3.2.jar'
 name = 'Structures+'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
@@ -33,20 +33,20 @@ x-prismlauncher-mc-versions = [
     '26.4-snapshot'
 ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Structures+ v3.1.jar'
+x-prismlauncher-version-number = 'Structures+ v3.2.jar'
 
 [download]
-hash = '1764bcc675a3270af877528287af43a11e9d1a56'
+hash = '47ea1b3ffcc1939e94012d9937db0d841876c8fc'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9394717
+file-id = 9887373
 project-id = 1437556
 
 [[x-prismlauncher-dependencies]]
-addonId = '1557837'
+addonId = '1521862'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -54,5 +54,5 @@ addonId = '1391238'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '1521862'
+addonId = '1557837'
 type = 'OPTIONAL'
