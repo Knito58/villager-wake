@@ -1,13 +1,13 @@
 name = "RFTools Builder"
-filename = "rftoolsbuilder-fabric-26.3-10.0.1-fabric.jar"
+filename = "rftoolsbuilder-fabric-26.3-10.0.2-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5db10f93c52717abd7edbf3eb36976d61b9390a5"
+hash = "914ae6f499273e052fdd370003f2eee706a7aa29"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9753515
+file-id = 9825600
 project-id = 347706

@@ -1,0 +1,13 @@
+name = "TONI's Better Trail Ruins: Archaeology & Buried Ruins (Forge/Fabric)"
+filename = "bettertrailruins-1.0.0-fabric-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "de410c8ab258ce08b0f22484a282aa03ee555833"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9629460
+project-id = 1726654

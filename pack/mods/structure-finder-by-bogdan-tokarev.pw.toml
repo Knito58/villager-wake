@@ -1,13 +1,13 @@
 name = "Structure Finder"
-filename = "structure-finder-26.3-universal-1.6.1.jar"
+filename = "structure-finder-26.3-universal-modern-1.7.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0af385db03acc3c6ca3cc0c7a958f32f34bc9c23"
+hash = "cf56c6dace3b9bef879d19bd3daeadad70af9ee7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9778498
+file-id = 9852847
 project-id = 1617048

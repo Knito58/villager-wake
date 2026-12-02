@@ -7,7 +7,7 @@
 | AppleSkin | 248787 | 8907912 | ok |
 | Architectury | 419699 | 9800578 | ok |
 | Areas | 391701 | 9276954 | ok |
-| Assorted_Lib | 851677 | 9702147 | ok |
+| Assorted_Lib | 851677 | 9917306 | ok |
 | Assorted_Sensors | 1728778 | 9809877 | ok |
 | Assorted_Tools | 409802 | 9810723 | ok |
 | ATi_Structures | 964608 | 8984314 | ok |
@@ -19,10 +19,10 @@
 | Berezka's_library | 1160598 | 8913643 | ok |
 | Better_Advancements | 272515 | 9300836 | ok |
 | Better_Archeology | 835687 | 9099997 | ok |
+| TONI's_Better_Trail_Ruins:_Archaeology_&_Buried_Ruins_(Forge/Fabric) | 1726654 | 9629460 | ok |
 | Bigger_Sponge_Absorption_Radius | 391896 | 9034887 | ok |
 | Billboard_Engine | 1758329 | 9428384 | ok |
 | Bobby | 409301 | 9077335 | ok |
-| Camera_Monitoring | 1686878 | 9756278 | ok |
 | CapabilityProxy | 266479 | 8940585 | ok |
 | Castle_Shift | 1474573 | 8911673 | ok |
 | Chunk_Loaders | 402924 | 8888019 | ok |
@@ -51,8 +51,8 @@
 | DnT_Pillager_Outpost_Overhaul | 920423 | 8926286 | ok |
 | Doorways | 1674727 | 9760371 | ok |
 | Easy_Auto_Cycler | 1242344 | 8980480 | ok |
-| [EMF]_Entity_Model_Features_[Fabric_&_Forge] | 844662 | 9188547 | ok |
-| Entity_Texture_Features | 568563 | 9420354 | ok |
+| Entity_Model_Features | 844662 | 9921733 | ok |
+| Entity_Texture_Features | 568563 | 9883856 | ok |
 | Epic_Structures:_Dungeons | 1501318 | 8984101 | ok |
 | Epic_Structures:_Igloo | 1511498 | 8528158 | ok |
 | Epic_Structures:_Witch_Huts | 1335768 | 8984107 | ok |
@@ -61,7 +61,7 @@
 | Explorer's_Compass | 491794 | 8916807 | ok |
 | Extended_Drawers:_Extensions | 1371952 | 9133800 | ok |
 | Extended_Drawers | 616602 | 9133795 | ok |
-| Fabric_API | 306612 | 9773407 | ok |
+| Fabric_API | 306612 | 9947836 | ok |
 | Fabric_Language_Kotlin | 308769 | 9106173 | ok |
 | Farmer's_Delight_Refabricated | 993166 | 9312043 | ok |
 | Farming_for_Blockheads | 261924 | 9406281 | ok |
@@ -76,7 +76,7 @@
 | Giant_Plane_Wreck | 1336925 | 9043130 | ok |
 | Gnetum | 1220460 | 9643747 | ok |
 | GravelMiner | 244759 | 8893514 | ok |
-| Grim_kingdoms:_Lost_structures_&_ruins_Vanilla_Edition | 1508633 | 8520589 | ok |
+| Grim_kingdoms:_Lost_structures_&_ruins_Vanilla_Edition | 1508633 | 9921075 | ok |
 | Hang_Glider | 852668 | 8982630 | ok |
 | Healing_Campfire | 342623 | 9374433 | ok |
 | Hide_Experimental_Warning | 1009556 | 9033950 | ok |
@@ -86,15 +86,15 @@
 | Hydrofarm | 1573076 | 8945104 | ok |
 | ImmediatelyFast | 686911 | 8905047 | ok |
 | Immersive_Aircraft_(Unofficial_Port) | 1680731 | 8902521 | ok |
-| Improved_Happy_Ghast | 1414156 | 8899448 | ok |
+| Improved_Happy_Ghast | 1414156 | 9847484 | ok |
 | Inventory_Mending | 1202499 | 9033826 | ok |
 | Iron_Chests_(Refabricated) | 1435228 | 8892534 | ok |
 | Iron_Furnaces_(Fabric_&_NeoForge) | 1506700 | 8948133 | ok |
 | It_Takes_a_Pillage_Continuation | 1111063 | 9773805 | ok |
 | Jade_🔍 | 324717 | 9042194 | ok |
-| Just_Enough_Items | 238222 | 9789976 | ok |
+| Just_Enough_Items | 238222 | 9885460 | ok |
 | Journeymap | 32274 | 9743453 | ok |
-| Just_Enough_Structures | 1733995 | 9456480 | ok |
+| Just_Enough_Structures | 1733995 | 9856895 | ok |
 | JustHammers | 681606 | 8991853 | ok |
 | Konfig | 1479633 | 9515371 | ok |
 | LaserIO_(Fabric) | 1718868 | 9340083 | ok |
@@ -112,7 +112,7 @@
 | MidnightLib | 488090 | 9184500 | ok |
 | Mineral_Chance | 412956 | 9409103 | ok |
 | ModernFix-mVUS | 1367508 | 8973698 | ok |
-| Mod_Menu | 308702 | 9572671 | ok |
+| Mod_Menu | 308702 | 9927056 | ok |
 | Mouse_Tweaks | 60089 | 8887995 | ok |
 | Nanite_Library | 1171906 | 8989744 | ok |
 | Naturalist | 627986 | 9280569 | ok |
@@ -134,7 +134,7 @@
 | Resourceful_Lib | 570073 | 8991147 | ok |
 | Respawning_Structures | 969937 | 9795633 | ok |
 | RFToolsBase | 326041 | 9753065 | ok |
-| RFToolsBuilder | 347706 | 9753515 | ok |
+| RFToolsBuilder | 347706 | 9825600 | ok |
 | RFToolsPower | 290209 | 9769071 | ok |
 | RPack-asamod | 1755858 | 9453699 | ok |
 | Searchables | 858542 | 9110866 | ok |
@@ -147,9 +147,9 @@
 | Stack_Refill | 411813 | 9278149 | ok |
 | Starter_Kit | 390717 | 9259646 | ok |
 | Storage_Drawers | 223852 | 9007424 | ok |
-| Structure_Finder | 1617048 | 9778498 | ok |
+| Structure_Finder | 1617048 | 9852847 | ok |
 | Structure_Pool_API | 927915 | 9004387 | ok |
-| Structures+ | 1437556 | 9394717 | ok |
+| Structures+ | 1437556 | 9887373 | ok |
 | SuperMartijn642's_Config_Lib | 438332 | 9009453 | ok |
 | SuperMartijn642's_Core_Lib | 454372 | 9447130 | ok |
 | TADA_-_Trimmed_Abilities_Dyeable_Armor | 1781660 | 9510422 | ok |
@@ -162,7 +162,6 @@
 | Thief | 839159 | 8947906 | ok |
 | Tom's_Storage_Autocrafting | 1778777 | 9577156 | ok |
 | Tom's_Simple_Storage_Mod_(Fabric) | 396826 | 9196713 | ok |
-| TONI's_Core_Lib | 1785763 | 9461406 | ok |
 | Tools_and_armor_of_Obsidian | 527894 | 9154982 | ok |
 | Torch_Toss | 1191803 | 8906560 | ok |
 | Towns_and_Towers | 626761 | 9341836 | ok |

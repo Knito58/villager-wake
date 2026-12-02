@@ -150,7 +150,7 @@ metafile = true
 
 [[files]]
 file = "mods/assorted-lib.pw.toml"
-hash = "57d053782d96f14d4f60b833abece644a585d586d411c76c6281fd25692856eb"
+hash = "a0d06decb57171b7e61f5acf26f4946e97b7eeb9ed5055c6831e4824fdafb02d"
 metafile = true
 
 [[files]]
@@ -209,6 +209,11 @@ hash = "6826c7e147eeb2cde5c6e3f37554d7817eaa2e48a83a0bfca0ece27f48027466"
 metafile = true
 
 [[files]]
+file = "mods/better-trail-ruins-archaeology-buried-ruins-forge.pw.toml"
+hash = "a335ad34e6825cf098f100d82828ac77495fbd0f4952cae6ab7ec935ea7983ab"
+metafile = true
+
+[[files]]
 file = "mods/bigger-sponge-absorption-radius.pw.toml"
 hash = "2897d381a6c2640d9ebabe79f886c3e73932e1e72f12e5830a882141c91fc7df"
 metafile = true
@@ -221,11 +226,6 @@ metafile = true
 [[files]]
 file = "mods/bobby.pw.toml"
 hash = "a23e8e48038b57e4b60f67f9a706f7392cdfb8d8b50e4b771763c26f99e5c91e"
-metafile = true
-
-[[files]]
-file = "mods/camera-monitoring-fully-customizable.pw.toml"
-hash = "7b28206f5b6c815f255cd6a326a2cc68599a5adeb7ded0e6f047a9b4de98e178"
 metafile = true
 
 [[files]]
@@ -370,12 +370,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "ec201989c467df189cfea9a62da04fdbafee8be80ad0d7fdca9a2ff34bc1a89c"
+hash = "94532fcb05dc1c08285ed258c96f81f814091ba711fbfc2fa0158d1ca88fab80"
 metafile = true
 
 [[files]]
 file = "mods/entity-texture-features-fabric.pw.toml"
-hash = "3dbfd0df12044b3280acc0fdd74438e8188b3cff8ddc7b01d3575a42eb0942b4"
+hash = "b5b5bdbd918b02618e0886a0e3626d63636d9de6de7abee73abd9cf559f267f0"
 metafile = true
 
 [[files]]
@@ -420,7 +420,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "ffe2652f6e4e1d4fa941543fefe7a79f4ce5b5a50c199eff0c9e333d04cc29a6"
+hash = "fc2e3ea93d6c65507d03d8be79bc4dbb8d428c52d5994d2fb7e5bdc98b5eaba8"
 metafile = true
 
 [[files]]
@@ -495,7 +495,7 @@ metafile = true
 
 [[files]]
 file = "mods/grim-kingdoms-lost-structures-ruins-vanilla.pw.toml"
-hash = "2bb62b33f817390f041b9a6da942fcc08303b1166f13a5b8d335e2f1089a9160"
+hash = "220e3dbe7c945eba88c495ecc6be2b7bdbfec31e4260e7b9dd22e6c2c511ca35"
 metafile = true
 
 [[files]]
@@ -545,7 +545,7 @@ metafile = true
 
 [[files]]
 file = "mods/improved-happy-ghast.pw.toml"
-hash = "d5a2edf56c95daa80ef4d66e49eb203faebf4de0020f2f468a2cf08c6370ad3f"
+hash = "5446c69bf346f8ab61ebf2baf9277afb19f2ee522e5444b156877b3b3e43bd0d"
 metafile = true
 
 [[files]]
@@ -575,7 +575,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "21c66bc3cbd7e4d6290a33cb8f3feeeed034e79a1002908868ae3e2fb5a90fc0"
+hash = "4a8832620de6f65d5147b2f128227e1b3f02988674575014904b71c71533f4f1"
 metafile = true
 
 [[files]]
@@ -585,7 +585,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-structures.pw.toml"
-hash = "46c7dda6382807b452895c4ff54a2841292a37ef6ab1bba3943624fddd0bc56b"
+hash = "5cb183fd4f6ccf3746f7d99392e17c4e2d98ffc17730532d8752afffd463899d"
 metafile = true
 
 [[files]]
@@ -675,7 +675,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "35af46686f76b220a24a28f290534e39bf8c1703f2b4de01b657da9da7d2d430"
+hash = "bc96a899aae243861f6e202b61dc346b6d1781cade6877b58f693ef549b59f2f"
 metafile = true
 
 [[files]]
@@ -785,7 +785,7 @@ metafile = true
 
 [[files]]
 file = "mods/rftools-builder.pw.toml"
-hash = "184883bc18288d0a1b177f137e3cf33da19b80e547ab5a1916f5888fb21cac53"
+hash = "21d501d29d2a607316184336c9c6a0748941531a33d10e9baae8eafd6d99db02"
 metafile = true
 
 [[files]]
@@ -850,7 +850,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure-finder-by-bogdan-tokarev.pw.toml"
-hash = "839d0f20ad9caed7f0d7e1072daa1a4d8b55f074deda8d2f357c2792b6218d91"
+hash = "71b070fa3829eb4ea847b53643245808436b7b79580e4c045abcf484d0b0c008"
 metafile = true
 
 [[files]]
@@ -860,7 +860,7 @@ metafile = true
 
 [[files]]
 file = "mods/structures-better-structures-exploration.pw.toml"
-hash = "88e15c40dec99eb5b8ed789502c404c3374d4130c298259d7fe0a6c8c9355937"
+hash = "8ce6f96fed7ceb721c8022540f3d6463d978efe451dd83713755a7b3745ffc76"
 metafile = true
 
 [[files]]
@@ -921,11 +921,6 @@ metafile = true
 [[files]]
 file = "mods/toms-storage-fabric.pw.toml"
 hash = "898495fcd05be2260c552cfa68c96409f06451109d07e4557737ce379a9ebd66"
-metafile = true
-
-[[files]]
-file = "mods/tonis-core-lib.pw.toml"
-hash = "ab76fc7ee71399ea51336cc77e694008dc2a617af63eb7d8419d7225426fafae"
 metafile = true
 
 [[files]]
