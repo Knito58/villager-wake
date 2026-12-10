@@ -1,18 +1,18 @@
-filename = 'homesteads-3.0.0-for-fabric-26.3.jar'
-name = 'Homesteads - Villager Expansion & New Professions'
+filename = 'homesteads-3.0.1-for-fabric-26.3.jar'
+name = 'homesteads'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'homesteads-3.0.0-for-fabric-26.3.jar'
+x-prismlauncher-version-number = 'homesteads-3.0.1-for-fabric-26.3'
 
 [download]
-hash = 'cec46f67d0f2773897b37125e862b3f39ea79dc4'
+hash = '2a733fb44a1e6587255033d296a95d55f2405491'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9234266
+file-id = 10157052
 project-id = 1336255

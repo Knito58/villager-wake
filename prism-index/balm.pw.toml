@@ -1,19 +1,19 @@
-filename = 'balm-fabric-26.3-26.3.0.3.jar'
+filename = 'balm-fabric-26.3-26.3.0.4.jar'
 name = 'Balm'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'balm-fabric-26.3-26.3.0.3.jar'
+x-prismlauncher-version-number = 'balm-fabric-26.3-26.3.0.4.jar'
 
 [download]
-hash = '1b44d97048c1c2e9cc7e0a03c00f5cb117463a60'
+hash = '7599c1387c1f1076f9db1ec748d40afa2b943309'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9035245
+file-id = 10032249
 project-id = 531761
 
 [[x-prismlauncher-dependencies]]

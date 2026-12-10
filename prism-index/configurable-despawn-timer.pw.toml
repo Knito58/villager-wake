@@ -1,19 +1,19 @@
-filename = 'configurabledespawntimer-26.3.0-4.8.jar'
+filename = 'configurabledespawntimer-26.3.0-4.9.jar'
 name = 'Configurable Despawn Timer'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-4.8 | Configurable Despawn Timer'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-4.9 | Configurable Despawn Timer'
 
 [download]
-hash = 'f67a0e7de121851f0115c716e59307d3a46670b7'
+hash = 'c13c5e15ecf816ae3ab226c878616ee83bea6764'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9515841
+file-id = 10139344
 project-id = 347751
 
 [[x-prismlauncher-dependencies]]

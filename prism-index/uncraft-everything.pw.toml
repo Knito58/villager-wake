@@ -1,18 +1,18 @@
-filename = 'uncrafteverything-fabric-26.3-26.3.0.5.jar'
+filename = 'uncrafteverything-fabric-26.3-26.3.0.6.jar'
 name = 'UncraftEverything'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'uncrafteverything-26.3.0.5+26.3-fabric'
+x-prismlauncher-version-number = 'uncrafteverything-26.3.0.6+26.3-fabric'
 
 [download]
-hash = 'e2300a2edfa7a5d3c5508e65aaffb1e7abdb4ef2'
+hash = 'e7688790fcff0439c10c19d6fce727e8c32dc169'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9434704
+file-id = 10135831
 project-id = 1244428

@@ -1,0 +1,25 @@
+filename = 'bobbyshare-1.4.0-mc26.3.jar'
+name = 'Bobby Share'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'bobbyshare-1.4.0+mc26.3.jar'
+
+[download]
+hash = '9525d1a8c9d06b1f4b85c8271bbe16e6046d1db6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9423723
+project-id = 1613607
+
+[[x-prismlauncher-dependencies]]
+addonId = '409301'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'

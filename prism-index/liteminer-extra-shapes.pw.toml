@@ -1,0 +1,21 @@
+filename = 'liteminer-extra-shapes-1.3.1-26.3.jar'
+name = 'Liteminer Extra Shapes'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Liteminer Extra Shapes 1.3.1+26.3'
+
+[download]
+hash = 'b7bde25f7d4a04405ec5e1e098b2943786822520'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9965348
+project-id = 1486857
+
+[[x-prismlauncher-dependencies]]
+addonId = '1133225'
+type = 'REQUIRED'

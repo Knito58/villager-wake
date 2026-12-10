@@ -1,25 +1,25 @@
-filename = 'liteminer-fabric-4.5.2+26.3.jar'
+filename = 'liteminer-fabric-4.8.0-26.3.jar'
 name = 'Liteminer'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'liteminer-fabric-4.5.2+26.3'
+x-prismlauncher-version-number = 'liteminer-fabric-4.8.0+26.3'
 
 [download]
-hash = '94081f6b6a107ae25d1ad31e555106663dc8ba63'
+hash = '2bb61ba38586e0b0541006ce71373b3ee77c67ef'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9119250
+file-id = 10145838
 project-id = 1133225
 
 [[x-prismlauncher-dependencies]]
-addonId = '1479633'
+addonId = '1139910'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '1139910'
+addonId = '1479633'
 type = 'REQUIRED'

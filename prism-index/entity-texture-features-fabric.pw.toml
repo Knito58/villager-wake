@@ -1,18 +1,18 @@
-filename = 'entity_texture_features-7.2.8-26.3-fabric.jar'
+filename = 'entity_texture_features-7.2.9-26.3-fabric.jar'
 name = 'Entity Texture Features'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '7.2.8-fabric-26.3'
+x-prismlauncher-version-number = '7.2.9-fabric-26.3'
 
 [download]
-hash = '6768605286eb7f6719702dacf3390a838d20f141'
+hash = '8b7ee448cbc708fc23eec9b1dca90d5fd71b2c64'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9883856
+file-id = 10151996
 project-id = 568563

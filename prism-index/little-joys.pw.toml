@@ -1,0 +1,25 @@
+filename = 'littlejoys-fabric-26.3-26.3.0.3.jar'
+name = 'Little Joys'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'littlejoys-fabric-26.3-26.3.0.3.jar'
+
+[download]
+hash = '920081fef1359cb6ebd4709296603cb4e34b5508'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10031428
+project-id = 1235950
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '531761'
+type = 'REQUIRED'

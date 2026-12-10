@@ -1,28 +1,20 @@
-filename = 'JustEnoughStructures-fabric-26.3-1.3.0.jar'
+filename = 'JustEnoughStructures-fabric-26.3-1.3.1.jar'
 name = 'Just Enough Structures'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Just Enough Structures 1.3.0-26.3 [FABRIC]'
+x-prismlauncher-version-number = 'Just Enough Structures 1.3.1-26.3 [FABRIC]'
 
 [download]
-hash = 'cdadab6018a3f19bf92a1054725d0d8167c9d405'
+hash = '6715d060bc2e38e3300570be430e99406721a1ca'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9856895
+file-id = 10169790
 project-id = 1733995
-
-[[x-prismlauncher-dependencies]]
-addonId = '308702'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '348521'
-type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '491794'
@@ -33,11 +25,7 @@ addonId = '431733'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '306612'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '238222'
+addonId = '580555'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -45,5 +33,17 @@ addonId = '310111'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '580555'
+addonId = '308702'
 type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '348521'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'

@@ -21,13 +21,10 @@ A Fabric modpack for Minecraft 26.3 (Fabric Loader 0.20.1, Java 25).
 
 ## Shaders
 
-Shaders run on the **Atmosphere Iris Fork** (CurseForge project 1798738,
-`prism-index/atmosphere-iris-fork.pw.toml`), which replaces the official Iris
-because Iris has no release for this Minecraft version yet. The fork is based on
-Iris 1.11.6 and keeps the mod id `iris`, so other mods that depend on Iris still
-resolve. It needs Sodium 0.9.x (included) and is not an official Iris build:
-report problems to the Atmosphere author, not to the Iris team. The default
-shader pack is Complementary Unbound; its settings are in `instance/shaderpacks/`.
+Shaders run on the official **Iris** (CurseForge project 455508,
+`prism-index/irisshaders.pw.toml`), version 1.11.6 for Minecraft 26.3, together
+with Sodium. The default shader pack is Complementary Unbound; its settings are
+in `instance/shaderpacks/`.
 
 ## Billboard API (manual download)
 

@@ -1,19 +1,19 @@
-filename = 'supermartijn642corelib-1.1.26d-fabric-mc26.3.jar'
+filename = 'supermartijn642corelib-1.1.27-fabric-mc26.3.jar'
 name = "SuperMartijn642's Core Lib"
 side = ''
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = "SuperMartijn642's Core Lib 1.1.26d for Fabric 26.3"
+x-prismlauncher-version-number = "SuperMartijn642's Core Lib 1.1.27 for Fabric 26.3"
 
 [download]
-hash = '05aff258290fe694c4efa5b4e758a3988a7c3e29'
+hash = 'b284a9b5343724cf8ba00ea3eeada0495418065f'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9447130
+file-id = 10099409
 project-id = 454372
 
 [[x-prismlauncher-dependencies]]

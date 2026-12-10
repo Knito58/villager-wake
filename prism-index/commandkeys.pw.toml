@@ -1,19 +1,19 @@
-filename = 'commandkeys-fabric-3.104.1+26.3.jar'
-name = 'Command Keys'
+filename = 'commandkeys-fabric-3.104.2-26.3.jar'
+name = 'CommandKeys'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'v3.104.1+26.3-Fabric'
+x-prismlauncher-version-number = 'v3.104.2+26.3-Fabric'
 
 [download]
-hash = '5dd0879fd2eb8738883140d24b4a67ddee4e4ded'
+hash = '539c32d7d3e0518dbf657f05a70b8e056c749ac4'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9106946
+file-id = 10048331
 project-id = 873388
 
 [[x-prismlauncher-dependencies]]

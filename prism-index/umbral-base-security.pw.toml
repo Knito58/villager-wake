@@ -1,0 +1,21 @@
+filename = 'umbral-1.7.0-dev.4.jar'
+name = 'UMBRAL Base Security'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'UMBRAL 1.7 Beta (dev.4)'
+
+[download]
+hash = '0de7ef66ec85f3d445af98fb6041a6a9a1ef5341'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9575776
+project-id = 1797118
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'

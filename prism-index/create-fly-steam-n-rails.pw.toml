@@ -1,0 +1,29 @@
+filename = 'Steam_Rails-1.7.3.4-fly-mc26.3.jar'
+name = "Create Fly: Steam 'n' Rails (Unofficial Port)"
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Steam_Rails-1.7.3.4+fly-mc26.3.jar'
+
+[download]
+hash = '4aa08a6be59c19901edbded3bac6b12260a08a2b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9660100
+project-id = 1656265
+
+[[x-prismlauncher-dependencies]]
+addonId = '1690328'
+type = 'EMBEDDED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1346281'
+type = 'REQUIRED'

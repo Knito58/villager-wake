@@ -1,19 +1,19 @@
-filename = 'journeymap-fabric-26.3-6.0.11.jar'
+filename = 'journeymap-fabric-26.3-6.0.12.jar'
 name = 'Journeymap'
 side = ''
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'journeymap-26.3-6.0.11+fabric'
+x-prismlauncher-version-number = 'journeymap-26.3-6.0.12+fabric'
 
 [download]
-hash = '1c3167ce5ae4d93dae174a767537789f7bc6ddd2'
+hash = 'b8734d70cffb160c8a35f00e5e7947961e0ccac4'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9743453
+file-id = 10140920
 project-id = 32274
 
 [[x-prismlauncher-dependencies]]

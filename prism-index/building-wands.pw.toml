@@ -1,0 +1,29 @@
+filename = 'BuildingWands_3.3.4_release_fabric_26.3.jar'
+name = 'BuildingWands'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Building Wands 3.3.4 - release - fabric - 26.3'
+
+[download]
+hash = '3b8fc12a86f064db7bda0effc4a4088e170d671c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10077984
+project-id = 363392
+
+[[x-prismlauncher-dependencies]]
+addonId = '308702'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '348521'
+type = 'REQUIRED'

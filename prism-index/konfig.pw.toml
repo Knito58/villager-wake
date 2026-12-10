@@ -1,18 +1,18 @@
-filename = 'konfig-fabric-0.10.3-26.3.jar'
+filename = 'konfig-fabric-0.11.0-26.3.jar'
 name = 'Konfig'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'konfig-fabric-0.10.3+26.3'
+x-prismlauncher-version-number = 'konfig-fabric-0.11.0+26.3'
 
 [download]
-hash = 'c36119e210a38f142b93433b3c050d3e4e5b5a24'
+hash = '0ef0c7e79e479697e2c7411b3e3b039cd63e71ca'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9515371
+file-id = 10144462
 project-id = 1479633

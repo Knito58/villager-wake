@@ -36,6 +36,11 @@
             "version": "26.3"
         },
         {
+            "cachedConflicts": [
+                {
+                    "uid": "net.fabricmc.intermediary"
+                }
+            ],
             "cachedName": "Fabric Loader",
             "cachedRequires": [
                 {

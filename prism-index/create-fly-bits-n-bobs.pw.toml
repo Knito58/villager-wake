@@ -1,0 +1,18 @@
+filename = 'CreateBitsnBobs-2.3.5.3-fly-mc26.3.jar'
+name = "Create Fly: Bits 'n' Bobs"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'CreateBitsnBobs-2.3.5.3+fly-mc26.3.jar'
+
+[download]
+hash = '4d270fb8ecc8ba7f33587bcfd7be9a2f5685aa2e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9534158
+project-id = 1693424

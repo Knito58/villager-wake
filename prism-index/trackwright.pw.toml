@@ -1,0 +1,29 @@
+filename = 'Trackwright-1.2.2-fly-mc26.3.jar'
+name = 'Create: Trackwright'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Trackwright-1.2.2+fly-mc26.3.jar'
+
+[download]
+hash = 'f294ffdc45f0c57cafea7e8675261d9dab9cb944'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9695645
+project-id = 1751599
+
+[[x-prismlauncher-dependencies]]
+addonId = '1690328'
+type = 'EMBEDDED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1346281'
+type = 'REQUIRED'

@@ -1,47 +1,23 @@
-filename = 'travelersbackpack-fabric-26.3-11.4.6.jar'
+filename = 'travelersbackpack-fabric-26.3-11.4.7.jar'
 name = "Traveler's Backpack"
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'travelersbackpack-fabric-26.3-11.4.6'
+x-prismlauncher-version-number = 'travelersbackpack-fabric-26.3-11.4.7'
 
 [download]
-hash = '02ad5297d333cf7fd8b773392e46a3568c4c2514'
+hash = '1c855adec326a22711ee50e17ccdf2fa3ef6453a'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9652723
+file-id = 10103829
 project-id = 541171
 
 [[x-prismlauncher-dependencies]]
-addonId = '341284'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '306612'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '233071'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '938917'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '393442'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '547434'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '235577'
+addonId = '310111'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -53,7 +29,11 @@ addonId = '238222'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '388800'
+addonId = '580555'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '393442'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -61,7 +41,27 @@ addonId = '276951'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '310111'
+addonId = '233071'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '938917'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1422317'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '235577'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '388800'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '341284'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -69,5 +69,9 @@ addonId = '544912'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '580555'
-type = 'OPTIONAL'
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '547434'
+type = 'REQUIRED'
