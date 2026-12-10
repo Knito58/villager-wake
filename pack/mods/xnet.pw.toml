@@ -1,13 +1,13 @@
 name = "XNet"
-filename = "xnet-fabric-26.3-10.0.3-fabric.jar"
+filename = "xnet-fabric-26.3-10.0.4-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0a36ed01ba52efd9d0c9732e55e802b4ae44bd1f"
+hash = "70f089dd8a6851dea7f051eba80f89e69b7cf9e7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9787559
+file-id = 10108481
 project-id = 260912

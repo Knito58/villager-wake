@@ -1,0 +1,13 @@
+name = "Building Wands"
+filename = "BuildingWands_3.3.4_release_fabric_26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3b8fc12a86f064db7bda0effc4a4088e170d671c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10077984
+project-id = 363392

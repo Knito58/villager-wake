@@ -1,0 +1,13 @@
+name = "Create Fly: Bits 'n' Bobs"
+filename = "CreateBitsnBobs-2.3.5.3-fly-mc26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4d270fb8ecc8ba7f33587bcfd7be9a2f5685aa2e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9534158
+project-id = 1693424

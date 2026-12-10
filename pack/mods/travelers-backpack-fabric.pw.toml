@@ -1,13 +1,13 @@
 name = "Traveler's Backpack [Fabric]"
-filename = "travelersbackpack-fabric-26.3-11.4.6.jar"
+filename = "travelersbackpack-fabric-26.3-11.4.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "02ad5297d333cf7fd8b773392e46a3568c4c2514"
+hash = "1c855adec326a22711ee50e17ccdf2fa3ef6453a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9652723
+file-id = 10103829
 project-id = 541171

@@ -1,0 +1,13 @@
+name = "Distant Horizons Memory Fix"
+filename = "distant_horizons_memory_fix-fabric-26.3-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "94d187ee11f7d86980500eec96d732a7a903181d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9570060
+project-id = 1767100

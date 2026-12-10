@@ -1,13 +1,13 @@
 name = "Lithostitched"
-filename = "lithostitched-2.0.6-fabric-26.3.jar"
+filename = "lithostitched-2.0.8-fabric-26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c1b73f95795985bbede0b6d43513304448bc5603"
+hash = "fd225c6407c1e104c70be0d35ffd9f6ae241eb77"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9154966
+file-id = 10063447
 project-id = 936015

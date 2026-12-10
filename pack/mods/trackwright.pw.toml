@@ -1,0 +1,13 @@
+name = "Create: Trackwright"
+filename = "Trackwright-1.2.2-fly-mc26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f294ffdc45f0c57cafea7e8675261d9dab9cb944"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9695645
+project-id = 1751599

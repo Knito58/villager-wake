@@ -1,13 +1,13 @@
 name = "Vertical Cut"
-filename = "vertical-cut-1.0.3.jar"
+filename = "vertical-cut-1.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "175fa680da8e4342738bbe34313c92d4f770d5bb"
+hash = "4feb3c50b00a78ade4be34b321f6282c9aec9a35"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9538021
+file-id = 10053770
 project-id = 1757767

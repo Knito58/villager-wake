@@ -1,13 +1,13 @@
-name = "Just Enough Structures"
-filename = "JustEnoughStructures-fabric-26.3-1.3.0.jar"
+name = "Just Enough Structures - JES"
+filename = "JustEnoughStructures-fabric-26.3-1.3.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cdadab6018a3f19bf92a1054725d0d8167c9d405"
+hash = "6715d060bc2e38e3300570be430e99406721a1ca"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9856895
+file-id = 10169790
 project-id = 1733995

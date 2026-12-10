@@ -1,13 +1,13 @@
 name = "Homesteads - Villager Expansion & New Professions"
-filename = "homesteads-3.0.0-for-fabric-26.3.jar"
+filename = "homesteads-3.0.1-for-fabric-26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cec46f67d0f2773897b37125e862b3f39ea79dc4"
+hash = "2a733fb44a1e6587255033d296a95d55f2405491"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9234266
+file-id = 10157052
 project-id = 1336255

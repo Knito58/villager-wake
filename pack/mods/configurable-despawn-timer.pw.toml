@@ -1,13 +1,13 @@
 name = "Configurable Despawn Timer"
-filename = "configurabledespawntimer-26.3.0-4.8.jar"
+filename = "configurabledespawntimer-26.3.0-4.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f67a0e7de121851f0115c716e59307d3a46670b7"
+hash = "c13c5e15ecf816ae3ab226c878616ee83bea6764"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9515841
+file-id = 10139344
 project-id = 347751

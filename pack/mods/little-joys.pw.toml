@@ -1,0 +1,13 @@
+name = "Little Joys"
+filename = "littlejoys-fabric-26.3-26.3.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "920081fef1359cb6ebd4709296603cb4e34b5508"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10031428
+project-id = 1235950

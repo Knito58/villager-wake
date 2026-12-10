@@ -1,13 +1,13 @@
 name = "LaserIO (Fabric)"
-filename = "laserio-fabric-26.3-1.10.2.6.jar"
+filename = "laserio-fabric-26.3-1.10.2.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7eaa17e602e93d088d39c562ec28bedcf22d53f5"
+hash = "8f0136be4ecb1334472b6c92820b4ef73f93a3e3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9340083
+file-id = 10022709
 project-id = 1718868

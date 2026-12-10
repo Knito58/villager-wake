@@ -1,13 +1,13 @@
 name = "Structures+ — Better Structures & Exploration"
-filename = "Structures-v3.2.jar"
+filename = "Structures-v3.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "47ea1b3ffcc1939e94012d9937db0d841876c8fc"
+hash = "c6944a22aef5b429c0b8e26fda3e51a65e0444fd"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9887373
+file-id = 10170521
 project-id = 1437556

@@ -1,0 +1,13 @@
+name = "Bobby Share"
+filename = "bobbyshare-1.4.0-mc26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9525d1a8c9d06b1f4b85c8271bbe16e6046d1db6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9423723
+project-id = 1613607
