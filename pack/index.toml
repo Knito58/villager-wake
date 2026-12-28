@@ -29,7 +29,7 @@ hash = "67f91525a77eed70e868af8e0d3492c962a276fa0a316aef564fb9bf77ab49ed"
 
 [[files]]
 file = "config/serilum/starterkit.json"
-hash = "28942ad988283cce48c1577ca88beb0dd74b4a611fdae2959428387e787d1f70"
+hash = "1123bf772211ccf7eb916ead53677a29a9bfe221fdb4532563344093d7673149"
 
 [[files]]
 file = "config/serilum/starterkit/commands/Default.txt"
@@ -98,6 +98,10 @@ hash = "fc971938f0c3fc97f5599c887c5a7a4d65e7d18853d4bf3de6c46d248a77274f"
 [[files]]
 file = "config/uncrafteverything-ftbquest-progression.json"
 hash = "04ed1cf15d1786c3ca1e8f8b944988d6381394f74222ba8649fbb042486b2990"
+
+[[files]]
+file = "config/verticalcut.json"
+hash = "d563d0ae1e574b7e0e79c8fddb21e256f3a79117fe4e7daaee64f09ddf4a7d87"
 
 [[files]]
 file = "config/waystones-common.toml"
