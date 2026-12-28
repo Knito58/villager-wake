@@ -1,13 +1,13 @@
 name = "Grim kingdoms: Lost structures & ruins Vanilla Edition"
-filename = "grim-kingdoms-lost-structures-ruins-vanilla-edition-2.0.1-1.21-26.jar"
+filename = "Grim-kingdoms-structures-Vanilla-1.21-26-2.0.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "81d3cb17cd72fd3c0279cd042966dfc90d9f4975"
+hash = "fe9b3e2f33896a07d4f2f0d5fab269932ac31673"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9921075
+file-id = 10310712
 project-id = 1508633

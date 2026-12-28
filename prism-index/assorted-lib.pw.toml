@@ -1,19 +1,20 @@
-filename = 'assortedlib-fabric-26.3-5.0.4.jar'
+filename = 'assortedlib-fabric-26.3-5.0.6.jar'
 name = 'Assorted Lib'
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Assorted Lib 5.0.4 (Fabric)'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Assorted Lib 5.0.6 (Fabric)'
 
 [download]
-hash = '21ba031e734726463013a5b0d1383494f19fea5c'
+hash = '8cb4f9b241f51c74d803c370f2d3f82cea142d0e'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9917306
+file-id = 10637648
 project-id = 851677
 
 [[x-prismlauncher-dependencies]]

@@ -1,0 +1,26 @@
+filename = 'assortedstorage-fabric-26.3-13.0.4.jar'
+name = 'Assorted Storage'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Assorted Storage 13.0.4 (Fabric)'
+
+[download]
+hash = 'c7621ece69ab4cb09b47ea111f2cc0aea83be33e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10637705
+project-id = 408724
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '851677'
+type = 'REQUIRED'

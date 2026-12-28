@@ -1,13 +1,13 @@
 name = "Polymorph+"
-filename = "polymorph_plus-fabric-1.5.1-26.3.0.jar"
+filename = "polymorph_plus-fabric-1.6.2-26.3.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "398b2b6bb2952d03472e6ebda2f50b1bf37e9a6e"
+hash = "8aa2029d52ea6fbcd438a0de58be048a8279230d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9743993
+file-id = 10395282
 project-id = 1586874

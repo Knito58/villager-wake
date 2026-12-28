@@ -1,0 +1,25 @@
+filename = 'toniscastles-1.0.0-fabric-26.3.jar'
+name = "TONI's Castles: Keeps, Gatehouses & Dungeons"
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "TONI's Castles 1.0.0 [Fabric 26.3]"
+
+[download]
+hash = '64a34922d549b38d95e04577489fb9a7abe06e75'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10040928
+project-id = 1850076
+
+[[x-prismlauncher-dependencies]]
+addonId = '1749059'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'

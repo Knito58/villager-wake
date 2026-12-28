@@ -1,25 +1,25 @@
-filename = 'lostcities-fabric-26.3-26.3-12.0.3-fabric.jar'
+filename = 'lostcities-fabric-26.3-26.3-12.0.6-fabric.jar'
 name = 'LostCities'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'LostCities - 26.3-12.0.3-fabric'
+x-prismlauncher-version-number = 'LostCities - 26.3-12.0.6-fabric'
 
 [download]
-hash = '3951df3daaa02b9e38386c6589c557ae758989a8'
+hash = '46cb40d1e49fb3c8783bcd23de83af90c88dd18f'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10060018
+file-id = 10463220
 project-id = 269024
 
 [[x-prismlauncher-dependencies]]
-addonId = '306612'
+addonId = '547434'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '547434'
+addonId = '306612'
 type = 'REQUIRED'

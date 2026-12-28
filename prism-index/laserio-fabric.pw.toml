@@ -1,28 +1,28 @@
-filename = 'laserio-fabric-26.3-1.10.2.7.jar'
+filename = 'laserio-fabric-26.3-1.10.2.9.jar'
 name = 'LaserIO'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'laserio-fabric-26.3-1.10.2.7.jar'
+x-prismlauncher-version-number = 'laserio-fabric-26.3-1.10.2.9.jar'
 
 [download]
-hash = '8f0136be4ecb1334472b6c92820b4ef73f93a3e3'
+hash = 'd1c8a733f1ab61b1b57df0b688f1556f77545a24'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10022709
+file-id = 10300002
 project-id = 1718868
-
-[[x-prismlauncher-dependencies]]
-addonId = '238222'
-type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '306612'
 type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '547434'

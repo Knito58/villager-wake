@@ -1,13 +1,13 @@
 name = "Assorted Lib"
-filename = "assortedlib-fabric-26.3-5.0.4.jar"
+filename = "assortedlib-fabric-26.3-5.0.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "21ba031e734726463013a5b0d1383494f19fea5c"
+hash = "8cb4f9b241f51c74d803c370f2d3f82cea142d0e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9917306
+file-id = 10637648
 project-id = 851677

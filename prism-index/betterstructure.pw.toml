@@ -1,21 +1,21 @@
-filename = 'castleshift-0.3.0+26.3-fabric.jar'
-name = 'Castle Shift'
+filename = 'structure-1.2.1-fabric-26.3.jar'
+name = 'Structure'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'castleshift 0.3.0'
+x-prismlauncher-version-number = 'structure-1.2.1-fabric-26.3.jar'
 
 [download]
-hash = '98d57e9757850e8519bbe4735de10b77e6aea660'
+hash = 'dadbc81765ab5b38e9e40903a12ccebee8481213'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8911673
-project-id = 1474573
+file-id = 10334908
+project-id = 1650812
 
 [[x-prismlauncher-dependencies]]
-addonId = '306612'
-type = 'OPTIONAL'
+addonId = '856996'
+type = 'REQUIRED'

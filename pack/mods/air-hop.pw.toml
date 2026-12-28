@@ -1,0 +1,13 @@
+name = "Air Hop"
+filename = "airhop-v26.3.0-mc26.3.x+fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "04821f612dfa955067b63a1800ad59ced0b4a2a3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8982256
+project-id = 323071

@@ -1,0 +1,25 @@
+filename = 'tonispillagercamps-1.0.0-fabric-26.3.jar'
+name = "TONI's Pillager Camps: War Tents, Siege Engines & Ravagers"
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "TONI's Pillager Camps 1.0.0 [Fabric 26.3]"
+
+[download]
+hash = '5fdf600cbc0674d298984dba9923d926bfb92698'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10120931
+project-id = 1859615
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1749059'
+type = 'REQUIRED'

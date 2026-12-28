@@ -1,13 +1,13 @@
 name = "Cyclops Core"
-filename = "cyclopscore-26.3-fabric-1.30.0-1258.jar"
+filename = "cyclopscore-26.3-fabric-1.30.0-1260.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5af85bdab697ae2e3ecf957a214b3addc03cbf8f"
+hash = "34231507329a678440425801d959029ac392ebff"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9732275
+file-id = 10238033
 project-id = 232758

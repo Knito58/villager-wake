@@ -1,12 +1,12 @@
 name = "Villager Wake"
 author = "Konitor"
-version = "1.3.0"
+version = "2.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0f77aed8545867c6d55e43fa601362e877117ca2d86ec301a0063c8028abfc85"
+hash = "c303a7588794a2f1e679df8fc8eb5a8c91ea00fcb07c829dfe33f08cbaeb9ba2"
 
 [versions]
 fabric = "0.20.1"

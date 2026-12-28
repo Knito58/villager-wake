@@ -1,13 +1,13 @@
 name = "Villages&Pillages"
-filename = "villagesandpillages-fabric-2.0.0+mc26.3.jar"
+filename = "villagesandpillages-fabric-2.0.1-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "edc1cce78cde1bc2864b9b2c296a406216928c42"
+hash = "4f3316fbf0cdf9d679eb594c5abb982c219f2c3c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9028188
+file-id = 10467128
 project-id = 915531

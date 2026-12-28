@@ -1,19 +1,20 @@
-filename = 'supermartijn642configlib-1.1.8a-fabric-mc26.3.jar'
-name = "SuperMartijn642's Config Lib"
-side = ''
+filename = 'papyrus-1.0.0-fabric-mc26.3.jar'
+name = "SuperMartijn642's Config Library"
+side = 'both'
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = "SuperMartijn642's Config Library 1.1.8a for Fabric 26.3"
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Papyrus Config Library 1.0.0 for Fabric 26.3'
 
 [download]
-hash = '4460d7fde6244e7e540d0794691e987371963526'
+hash = 'f03af57e862104788e1896ae82470c0936659d4d'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9009453
+file-id = 10664408
 project-id = 438332
 
 [[x-prismlauncher-dependencies]]

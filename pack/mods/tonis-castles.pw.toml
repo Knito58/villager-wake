@@ -1,0 +1,13 @@
+name = "TONI's Castles: Keeps, Gatehouses & Dungeons"
+filename = "toniscastles-1.0.0-fabric-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "64a34922d549b38d95e04577489fb9a7abe06e75"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10040928
+project-id = 1850076

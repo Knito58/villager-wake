@@ -1,13 +1,13 @@
 name = "TADA - Trimmed Abilities Dyeable Armor"
-filename = "tada-1.1.0.jar"
+filename = "tada-1.1.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "81767a90fe91c36dea8c90102a14f6895708afce"
+hash = "97f4d5fe12b4fee7111de4387356f3e6684180e5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9510422
+file-id = 10287479
 project-id = 1781660

@@ -1,35 +1,35 @@
-filename = 'rftoolsbuilder-fabric-26.3-10.0.3-fabric.jar'
+filename = 'rftoolsbuilder-fabric-26.3-10.0.4-fabric.jar'
 name = 'RFToolsBuilder'
 side = ''
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'RFToolsBuilder - 26.3-10.0.3-fabric'
+x-prismlauncher-version-number = 'RFToolsBuilder - 26.3-10.0.4-fabric'
 
 [download]
-hash = 'bf6cc284e478f2e82c5cc6d93583fc58221cf548'
+hash = '5fa2394893a37957ae985b8d3c104b4eb4d3a5dc'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9969371
+file-id = 10441962
 project-id = 347706
-
-[[x-prismlauncher-dependencies]]
-addonId = '245211'
-type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '306612'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '547434'
-type = 'REQUIRED'
+addonId = '245211'
+type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '326041'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '547434'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]

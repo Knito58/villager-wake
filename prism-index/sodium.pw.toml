@@ -1,18 +1,18 @@
-filename = 'sodium-fabric-0.9.2+mc26.3.jar'
+filename = 'sodium-fabric-0.9.4-mc26.3.jar'
 name = 'Sodium'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Sodium 0.9.2 for Fabric 26.3'
+x-prismlauncher-version-number = 'Sodium 0.9.4 for Fabric 26.3'
 
 [download]
-hash = '9acfe851e36f4fb27d7c5baa224e8bd4e0334283'
+hash = '861d8a780378d6b4ee7aa0ec4b15a41ae8ef9d72'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8888037
+file-id = 10105303
 project-id = 394468

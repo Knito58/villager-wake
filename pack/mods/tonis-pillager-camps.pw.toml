@@ -1,0 +1,13 @@
+name = "TONI's Pillager Camps: War Tents, Siege Engines & Ravagers"
+filename = "tonispillagercamps-1.0.0-fabric-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5fdf600cbc0674d298984dba9923d926bfb92698"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10120931
+project-id = 1859615

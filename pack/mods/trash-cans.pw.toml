@@ -1,13 +1,13 @@
 name = "Trash Cans"
-filename = "trashcans-1.1.2a-fabric-mc26.3.jar"
+filename = "trashcans-1.1.3-fabric-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "18852bdfad92f166a1bd148d6e9f0b7c0922cb53"
+hash = "0cfa4967869b8bc806563bb0ee87fdfe817e613e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9389458
+file-id = 10386937
 project-id = 394535

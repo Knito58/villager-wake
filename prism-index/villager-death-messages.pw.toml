@@ -1,19 +1,19 @@
-filename = 'villagerdeathmessages-26.3.0-4.0.jar'
+filename = 'villagerdeathmessages-26.3.0-4.1.jar'
 name = 'Villager Death Messages'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-4.0 | Villager Death Messages'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-4.1 | Villager Death Messages'
 
 [download]
-hash = 'ede271dae463d1ae413243d8e23eda4916396065'
+hash = '0af7571c0216961518f5b1f959d768e7c11b4730'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9032284
+file-id = 10416369
 project-id = 341777
 
 [[x-prismlauncher-dependencies]]

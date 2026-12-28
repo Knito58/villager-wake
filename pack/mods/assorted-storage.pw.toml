@@ -1,0 +1,13 @@
+name = "Assorted Storage"
+filename = "assortedstorage-fabric-26.3-13.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c7621ece69ab4cb09b47ea111f2cc0aea83be33e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10637705
+project-id = 408724

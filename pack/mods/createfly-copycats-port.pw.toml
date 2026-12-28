@@ -1,13 +1,13 @@
 name = "Create Fly: Copycats+  Port"
-filename = "Copycats-CreateFly-26.3-v1.20.jar"
+filename = "Copycats-CreateFly-26.3-v1.25.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "cc56ccd48fb3bc2a6cce65b4b7024ad1ee3fe47a"
+hash = "d3b6ddc8bf37cb114349a83efcb9adffa1325259"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10154609
+file-id = 10633662
 project-id = 1569572

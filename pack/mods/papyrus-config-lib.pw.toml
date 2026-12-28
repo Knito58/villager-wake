@@ -1,0 +1,13 @@
+name = "Papyrus Config Library"
+filename = "papyrus-1.0.0-fabric-mc26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f03af57e862104788e1896ae82470c0936659d4d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10664408
+project-id = 438332

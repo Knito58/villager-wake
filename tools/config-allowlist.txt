@@ -10,6 +10,7 @@ adchimneys-common.toml
 serilum/mineralchance.json
 uncrafteverything-*
 waystones-*
+verticalcut.json
 thief-*
 serilum/configurabledespawntimer.json
 serilum/youritemsaresafe.json

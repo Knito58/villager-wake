@@ -1,19 +1,19 @@
-filename = 'healingcampfire-26.3.0-7.1.jar'
+filename = 'healingcampfire-26.3.0-7.2.jar'
 name = 'Healing Campfire'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-7.1 | Healing Campfire'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-7.2 | Healing Campfire'
 
 [download]
-hash = '308c44f664b463e208f9a02659deb8995f368a92'
+hash = '4c04e39e9c6ed89092cf3b259eb42ca6e234ca51'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9374433
+file-id = 10354463
 project-id = 342623
 
 [[x-prismlauncher-dependencies]]

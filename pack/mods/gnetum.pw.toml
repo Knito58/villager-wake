@@ -1,13 +1,13 @@
 name = "Gnetum"
-filename = "Gnetum-4.6.5-26.3-fabric.jar"
+filename = "Gnetum-4.8.0-26.3-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "53cb0e86ea664c24ae0388ce3476c8dae23dc9b7"
+hash = "46fd2e1f1fe85e18ef57c20ed27017a1363108a5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9643747
+file-id = 10648354
 project-id = 1220460

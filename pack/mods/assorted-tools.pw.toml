@@ -1,13 +1,13 @@
 name = "Assorted Tools"
-filename = "assortedtools-fabric-26.3-13.0.2.jar"
+filename = "assortedtools-fabric-26.3-13.0.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c3d8594c3dafe0b56f34b363d08c9af8776e983d"
+hash = "7a2213bc9b4acbfd4507707ce55f83df069ff47e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9810723
+file-id = 10531448
 project-id = 409802

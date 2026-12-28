@@ -1,19 +1,19 @@
-filename = 'areas-26.3.0-7.0.jar'
+filename = 'areas-26.3.0-8.1.jar'
 name = 'Areas'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-7.0 | Areas'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-8.1 | Areas'
 
 [download]
-hash = 'c090499f4be2de071f09a7ff0e7a5ad79e7c3cce'
+hash = 'd8fbd39f5cebc5940095718b19b4ab8c90074950'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9276954
+file-id = 10354173
 project-id = 391701
 
 [[x-prismlauncher-dependencies]]

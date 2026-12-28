@@ -1,0 +1,13 @@
+name = "Chunk Loader: Interactive"
+filename = "chunk-loader-1.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c2a22372648bd2b68cb68ea98f8ed5742124550a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9423080
+project-id = 1781035

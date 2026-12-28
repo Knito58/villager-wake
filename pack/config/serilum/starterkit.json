@@ -44,8 +44,8 @@
 		"//": "Whether an announcement should be broadcasted to the server whenever a new player makes a kit choice. 'randomizeMultipleKitsToggle' must be disabled, and there must be at least 2 starter kits available.",
 		"value": false
 	},
-	"enableFTBIslandCreateCompatibility": {
-		"//": "Whether the starter kit should be re-set after the '/ftbteamislands create' command from FTB Team Islands. Does nothing when it's not installed.",
-		"value": true
+	"enableFTBTeamBasesCompatibility": {
+		"//": "Whether the starter kit should be re-set the first time a player enters a base dimension from FTB Team Bases. Does nothing when it's not installed.",
+		"value": false
 	}
 }

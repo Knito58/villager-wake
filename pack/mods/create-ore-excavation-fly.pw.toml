@@ -1,13 +1,13 @@
 name = "Create: Ore Excavation Fly"
-filename = "create-ore-excavation-fly-1.0.1-mc26.3.jar"
+filename = "create-ore-excavation-fly-1.2.0-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c7e67c0b6bf6ad0e17dbac1f0081dbef174ce1cd"
+hash = "21eb9d3a4ec43994251ebaf2845dd9d52800ec85"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9531480
+file-id = 10554225
 project-id = 1786938

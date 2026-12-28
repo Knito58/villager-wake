@@ -1,13 +1,13 @@
 name = "Areas"
-filename = "areas-26.3.0-7.0.jar"
+filename = "areas-26.3.0-8.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c090499f4be2de071f09a7ff0e7a5ad79e7c3cce"
+hash = "d8fbd39f5cebc5940095718b19b4ab8c90074950"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9276954
+file-id = 10354173
 project-id = 391701

@@ -1,13 +1,13 @@
 name = "McJtyLib"
-filename = "mcjtylib-fabric-26.3-11.0.6-fabric.jar"
+filename = "mcjtylib-fabric-26.3-11.0.8-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1350449aa715a03c39b29a5200e470d22696c709"
+hash = "23db1df58865222e1fd1af8d1738d599a23f0c28"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9752952
+file-id = 10644681
 project-id = 233105
