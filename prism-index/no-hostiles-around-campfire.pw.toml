@@ -1,19 +1,19 @@
-filename = 'nohostilesaroundcampfire-26.3.0-8.1.jar'
+filename = 'nohostilesaroundcampfire-26.3.0-8.4.jar'
 name = 'No Hostiles Around Campfire'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-8.1 | No Hostiles Around Campfire'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-8.4 | No Hostiles Around Campfire'
 
 [download]
-hash = '7989a4d8c4d36e2839bc211f316250732fd27ce7'
+hash = '2e37e186e27bf214e932e430ac19872d44d6c145'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9374490
+file-id = 10361190
 project-id = 347394
 
 [[x-prismlauncher-dependencies]]

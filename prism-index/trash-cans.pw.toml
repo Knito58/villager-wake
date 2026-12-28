@@ -1,23 +1,23 @@
-filename = 'trashcans-1.1.2a-fabric-mc26.3.jar'
+filename = 'trashcans-1.1.3-fabric-mc26.3.jar'
 name = 'Trash Cans'
 side = ''
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Trash Cans 1.1.2a for Fabric 26.3'
+x-prismlauncher-version-number = 'Trash Cans 1.1.3 for Fabric 26.3'
 
 [download]
-hash = '18852bdfad92f166a1bd148d6e9f0b7c0922cb53'
+hash = '0cfa4967869b8bc806563bb0ee87fdfe817e613e'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9389458
+file-id = 10386937
 project-id = 394535
 
 [[x-prismlauncher-dependencies]]
-addonId = '306612'
+addonId = '438332'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
@@ -25,5 +25,5 @@ addonId = '454372'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '438332'
+addonId = '306612'
 type = 'REQUIRED'

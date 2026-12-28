@@ -1,8 +1,9 @@
-filename = 'Clarity 1.1.2.zip'
+filename = 'Clarity-1.1.3.zip'
 name = 'Clarity'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [
     '1.8-Snapshot',
     '1.8',
@@ -106,15 +107,15 @@ x-prismlauncher-mc-versions = [
     '26.2',
     '26.3'
 ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Clarity v1.1.2'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Clarity 1.1.3'
 
 [download]
-hash = '3740596f14de5a2e37316eff24c000f5c15730a7'
+hash = '11202ee317924962416e89617148b1755fec5cdd'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7824966
+file-id = 9877537
 project-id = 1389097

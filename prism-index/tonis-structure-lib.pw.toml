@@ -1,0 +1,18 @@
+filename = 'tonistructures-1.2.1+fabric-26.3.jar'
+name = "TONI's Structure Lib"
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "TONI's Structure Lib 1.2.1 (Fabric 26.3)"
+
+[download]
+hash = 'f6510b7e289569cdf0e1345434eeca9a31778171'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9275321
+project-id = 1749059

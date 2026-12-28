@@ -1,0 +1,18 @@
+filename = 'xercapaint-26.3-2.0.0.jar'
+name = 'Joy of Painting'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Fabric 26.3 - Version 2.0.0'
+
+[download]
+hash = '94456c6f3a47ab3460aebfb9b1e4a64fccea7dd2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10420298
+project-id = 350727

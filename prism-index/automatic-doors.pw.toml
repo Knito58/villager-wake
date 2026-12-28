@@ -1,19 +1,19 @@
-filename = 'automaticdoors-26.3.0-5.2.jar'
+filename = 'automaticdoors-26.3.0-5.4.jar'
 name = 'Automatic Doors'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-5.2 | Automatic Doors'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-5.4 | Automatic Doors'
 
 [download]
-hash = '2ffce649e27136532eb1465a2e5fff86778ed0d2'
+hash = '03565c09bc020d59d4b4039d32dcac6b5c71ca63'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10141905
+file-id = 10423858
 project-id = 347635
 
 [[x-prismlauncher-dependencies]]

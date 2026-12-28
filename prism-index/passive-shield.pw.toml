@@ -1,19 +1,19 @@
-filename = 'passiveshield-26.3.0-4.0.jar'
+filename = 'passiveshield-26.3.0-4.1.jar'
 name = 'Passive Shield'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-4.0 | Passive Shield'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-4.1 | Passive Shield'
 
 [download]
-hash = '4ca9bccbab0812d150951a62440cd7be2a41b164'
+hash = '41f320b17301b279975534d7de2d0af21d5121a0'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9033349
+file-id = 10476217
 project-id = 447359
 
 [[x-prismlauncher-dependencies]]

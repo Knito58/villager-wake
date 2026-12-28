@@ -1,0 +1,21 @@
+filename = 'EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar'
+name = 'Enchantment Descriptions'
+side = ''
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar'
+
+[download]
+hash = 'df05cffc9b065262262e649dd90da0defb70f31a'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8993538
+project-id = 250419
+
+[[x-prismlauncher-dependencies]]
+addonId = '1023259'
+type = 'REQUIRED'

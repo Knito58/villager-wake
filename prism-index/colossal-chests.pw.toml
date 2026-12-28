@@ -1,19 +1,19 @@
-filename = 'colossalchests-26.3-fabric-1.8.16-322.jar'
-name = 'Colossal Chests'
+filename = 'colossalchests-26.3-fabric-1.8.16-627.jar'
+name = 'ColossalChests'
 side = ''
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'colossalchests-26.3-fabric-1.8.16-322.jar'
+x-prismlauncher-version-number = 'colossalchests-26.3-fabric-1.8.16-627.jar'
 
 [download]
-hash = '093dae482d589edc2f9f2e44ae818e2796055776'
+hash = '50af095ba3b3a6cdafa1bc6cad0aa31b70e21f17'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8940530
+file-id = 10238068
 project-id = 237875
 
 [[x-prismlauncher-dependencies]]

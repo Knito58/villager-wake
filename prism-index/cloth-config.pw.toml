@@ -1,18 +1,18 @@
-filename = 'cloth-config-fabric-26.3.161.jar'
+filename = 'cloth-config-fabric-26.3.172.jar'
 name = 'Cloth Config v26.3'
 side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3-snapshot', '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric 26.3] v26.3.161'
+x-prismlauncher-version-number = '[Fabric 26.3] v26.3.172'
 
 [download]
-hash = '60a093c15cd1a4c9791648445f06cf1af5c6b35a'
+hash = '83eca40de4d9fa74ea5c4963ac580493934480d3'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9807593
+file-id = 10271454
 project-id = 348521

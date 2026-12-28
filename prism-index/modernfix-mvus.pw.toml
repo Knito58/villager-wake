@@ -1,18 +1,22 @@
-filename = 'modernfix-5.27.20-build.2.jar'
-name = 'ModernFix-mVUS'
-side = ''
-x-prismlauncher-dependencies = []
+filename = 'modernfix-fabric-5.29.1-build.2-mc26.3.jar'
+name = 'ModernFix'
+side = 'both'
 x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'modernfix-5.27.20-build.2'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'modernfix-fabric-5.29.1-build.2+mc26.3'
 
 [download]
-hash = 'b63337e801fbf2cb420a049d69220c56e083f514'
+hash = '47993b3205b58d78c0c574d240d7c3e8706051a2'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8973698
+file-id = 10604939
 project-id = 1367508
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'

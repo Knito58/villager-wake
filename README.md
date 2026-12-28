@@ -2,6 +2,8 @@
 
 A Fabric modpack for Minecraft 26.3 (Fabric Loader 0.20.1, Java 25).
 
+**Memory:** give the game 8 GB of RAM (8192 MB). Version 2.0.0 needs 2 GB more than 1.3.0.
+
 ## Layout
 
 - `prism-index/` holds the mod list as exported from the Prism Launcher instance

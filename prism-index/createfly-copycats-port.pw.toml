@@ -1,19 +1,20 @@
-filename = 'Copycats-CreateFly-26.3-v1.20.jar'
+filename = 'Copycats-CreateFly-26.3-v1.25.jar'
 name = 'Create: Copycats+ (CreateFly Port)'
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '26.3' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Copycats-CreateFly-26.3-v1.20.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Copycats-CreateFly-26.3-v1.25.jar'
 
 [download]
-hash = 'cc56ccd48fb3bc2a6cce65b4b7024ad1ee3fe47a'
+hash = 'd3b6ddc8bf37cb114349a83efcb9adffa1325259'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10154609
+file-id = 10633662
 project-id = 1569572
 
 [[x-prismlauncher-dependencies]]

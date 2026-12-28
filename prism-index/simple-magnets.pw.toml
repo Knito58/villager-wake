@@ -1,19 +1,19 @@
-filename = 'simplemagnets-1.1.12-fabric-mc26.3.jar'
+filename = 'simplemagnets-1.1.13-fabric-mc26.3.jar'
 name = 'Simple Magnets'
 side = ''
 x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'Simple Magnets 1.1.12 for Fabric 26.3'
+x-prismlauncher-version-number = 'Simple Magnets 1.1.13 for Fabric 26.3'
 
 [download]
-hash = 'f294682c29589c460398716c0df9dcd68f1179b2'
+hash = 'dac8ce968422e7c8a124591fbc6edf007e4c00c2'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8888008
+file-id = 10328276
 project-id = 394140
 
 [[x-prismlauncher-dependencies]]
@@ -21,13 +21,13 @@ addonId = '438332'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '341284'
-type = 'OPTIONAL'
+addonId = '306612'
+type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '454372'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '306612'
-type = 'REQUIRED'
+addonId = '1509777'
+type = 'OPTIONAL'

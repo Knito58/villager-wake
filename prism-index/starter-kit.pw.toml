@@ -1,19 +1,19 @@
-filename = 'starterkit-26.3.0-9.0.jar'
+filename = 'starterkit-26.3.0-9.3.jar'
 name = 'Starter Kit'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '26.3' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-9.0 | Starter Kit'
+x-prismlauncher-version-number = '[Fabric/Forge/Neo] 26.3.0-9.3 | Starter Kit'
 
 [download]
-hash = '9917a5000709034ac75236965dfb0192f8009f98'
+hash = 'deec1de419d94d336508bf0ef50eaa5c4a9252d0'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9259646
+file-id = 10504820
 project-id = 390717
 
 [[x-prismlauncher-dependencies]]
