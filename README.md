@@ -18,7 +18,7 @@ A Fabric modpack for Minecraft 26.3 (Fabric Loader 0.20.1, Java 25).
 - `overrides/config/` is the only place for mod configs. It holds only the
   settings that were changed on purpose (Starter Kit,
   Advanced Chimneys, Mineral Chance, Uncraft Everything,
-  Waystones, Thief, Configurable Despawn Timer, Your Items Are Safe). They
+  Waystones, Thief, Configurable Despawn Timer, Your Items Are Safe, Vertical Cut). They
   are copied into the pack.
 
 ## Shaders
