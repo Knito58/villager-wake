@@ -1,13 +1,13 @@
 name = "Villager Death Messages"
-filename = "villagerdeathmessages-26.3.0-4.0.jar"
+filename = "villagerdeathmessages-26.3.0-4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "ede271dae463d1ae413243d8e23eda4916396065"
+hash = "0af7571c0216961518f5b1f959d768e7c11b4730"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9032284
+file-id = 10416369
 project-id = 341777

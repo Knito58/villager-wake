@@ -1,13 +1,13 @@
 name = "Wireless Chargers"
-filename = "wirelesschargers-1.0.10-fabric-mc26.3.jar"
+filename = "wirelesschargers-1.1.0-fabric-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "164108ee76ed2c424430a71529de96a6db140ccc"
+hash = "d456eade85b4fdcd9d420bb34bb350b32077d88b"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8888127
+file-id = 10513001
 project-id = 510656

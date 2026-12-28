@@ -1,13 +1,13 @@
 name = "Starter Kit"
-filename = "starterkit-26.3.0-9.0.jar"
+filename = "starterkit-26.3.0-9.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "9917a5000709034ac75236965dfb0192f8009f98"
+hash = "deec1de419d94d336508bf0ef50eaa5c4a9252d0"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9259646
+file-id = 10504820
 project-id = 390717

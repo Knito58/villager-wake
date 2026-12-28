@@ -1,13 +1,13 @@
 name = "[EMF] Entity Model Features [Fabric & Forge]"
-filename = "entity_model_features-3.3.16-26.3-fabric.jar"
+filename = "entity_model_features-3.3.17-26.3-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "66860286e2e3a87e684734d238449401b68e4423"
+hash = "7bfb525117d498ab32f68e6aaf75d1d5bd2d6d00"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10152453
+file-id = 10460906
 project-id = 844662

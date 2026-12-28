@@ -1,13 +1,13 @@
 name = "SuperMartijn642's Core Lib"
-filename = "supermartijn642corelib-1.1.27-fabric-mc26.3.jar"
+filename = "supermartijn642corelib-1.1.30-fabric-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b284a9b5343724cf8ba00ea3eeada0495418065f"
+hash = "b515cbd9122da3aa35ca38bace83a595dc521780"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10099409
+file-id = 10612249
 project-id = 454372

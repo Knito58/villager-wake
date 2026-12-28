@@ -1,13 +1,13 @@
 name = "RFTools Power"
-filename = "rftoolspower-fabric-26.3-10.0.5-fabric.jar"
+filename = "rftoolspower-fabric-26.3-10.0.7-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "65d7c8dcdf07409d1ab44265c6ebbc77cc9b8058"
+hash = "53d8cf6852d668b7ba2d351f684d2551bd9ead13"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9769071
+file-id = 10645149
 project-id = 290209

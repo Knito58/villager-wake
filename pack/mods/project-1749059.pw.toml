@@ -1,0 +1,13 @@
+name = "project-1749059"
+filename = "tonistructures-1.2.1+fabric-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f6510b7e289569cdf0e1345434eeca9a31778171"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9275321
+project-id = 1749059

@@ -1,13 +1,13 @@
 name = "Cupboard"
-filename = "cupboard-fabric-26.3-4.2.jar"
+filename = "cupboard-fabric-26.3-4.4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a3d53b259c44513fd27d1a1ccc998824c574c0c2"
+hash = "1f85103b7af704a6be6315d1067b61bc7a1e9b6c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8890593
+file-id = 10241722
 project-id = 326652

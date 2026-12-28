@@ -1,13 +1,13 @@
 name = "The Lost Cities"
-filename = "lostcities-fabric-26.3-26.3-12.0.3-fabric.jar"
+filename = "lostcities-fabric-26.3-26.3-12.0.6-fabric.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3951df3daaa02b9e38386c6589c557ae758989a8"
+hash = "46cb40d1e49fb3c8783bcd23de83af90c88dd18f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10060018
+file-id = 10463220
 project-id = 269024

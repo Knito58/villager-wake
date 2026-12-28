@@ -1,13 +1,13 @@
 name = "Healing Campfire"
-filename = "healingcampfire-26.3.0-7.1.jar"
+filename = "healingcampfire-26.3.0-7.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "308c44f664b463e208f9a02659deb8995f368a92"
+hash = "4c04e39e9c6ed89092cf3b259eb42ca6e234ca51"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9374433
+file-id = 10354463
 project-id = 342623

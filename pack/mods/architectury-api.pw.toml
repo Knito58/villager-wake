@@ -1,13 +1,13 @@
 name = "Architectury API"
-filename = "architectury-fabric-22.1.7.jar"
+filename = "architectury-fabric-22.1.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7dbb13532bb41ec0d8ed3ff541a440260f1bbd1a"
+hash = "6f52cc4c9efb41ce16c6e7ed54897a4ed31e8470"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9800578
+file-id = 10583493
 project-id = 419699

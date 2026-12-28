@@ -1,13 +1,13 @@
 name = "Farmer's Delight Refabricated"
-filename = "FarmersDelight-26.3-3.6.31-refabricated.jar"
+filename = "FarmersDelight-26.3-3.6.32-refabricated.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "71cd560fbcd0740b53a89da455a3668000199735"
+hash = "127734a7feb241e0cc4d4fb78244ddfdf65aa32f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10147516
+file-id = 10367252
 project-id = 993166

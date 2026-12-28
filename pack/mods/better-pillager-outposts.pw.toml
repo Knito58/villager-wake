@@ -1,0 +1,13 @@
+name = "TONI's Better Pillager Outposts: Fortified War Camps (Forge/Fabric)"
+filename = "betteroutposts-fabric-26.3-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ca0169650411da4fb3fa5dcb875da583621ecb02"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9279048
+project-id = 1745262

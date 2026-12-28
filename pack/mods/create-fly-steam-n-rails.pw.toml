@@ -1,13 +1,13 @@
 name = "Create Fly: Steam 'n' Rails (Unofficial Port)"
-filename = "Steam_Rails-1.7.3.4-fly-mc26.3.jar"
+filename = "Steam_Rails-1.7.4.1-fly-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4aa08a6be59c19901edbded3bac6b12260a08a2b"
+hash = "43a087d96213863554b7fb769ccc3b8ace99a76d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9660100
+file-id = 10638372
 project-id = 1656265

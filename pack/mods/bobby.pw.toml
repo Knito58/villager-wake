@@ -1,13 +1,13 @@
 name = "Bobby"
-filename = "bobby-5.2.16+mc26.3.jar"
+filename = "bobby-5.2.17-mc26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "01be4d0fedbfb0213c103371d7ca841387191ff7"
+hash = "77826698128c05f66b0ff6f948a33176de503c29"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9077335
+file-id = 10251869
 project-id = 409301

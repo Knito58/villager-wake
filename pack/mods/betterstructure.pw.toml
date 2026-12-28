@@ -1,0 +1,13 @@
+name = "Better Structure"
+filename = "structure-1.2.1-fabric-26.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dadbc81765ab5b38e9e40903a12ccebee8481213"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10334908
+project-id = 1650812

@@ -1,13 +1,13 @@
 name = "Clarity"
-filename = "Clarity 1.1.2.zip"
+filename = "Clarity-1.1.3.zip"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3740596f14de5a2e37316eff24c000f5c15730a7"
+hash = "11202ee317924962416e89617148b1755fec5cdd"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7824966
+file-id = 9877537
 project-id = 1389097
