@@ -5,7 +5,7 @@ pack whose manifest contains one. This script asks the CurseForge API (Modrinth 
 entries) about every pinned project and file, and about the required dependencies of each file.
 
 Usage: python3 tools/check_availability.py [folder ...] [--exclude tools/availability-exclude.txt]
-Defaults to prism-index and instance/shaderpacks. Needs the secret CF_API_KEY in the environment.
+Defaults to prism-index and instance/shaderpacks. Needs the CurseForge API key in the environment variable CF_API_KEY (the workflows fill it from the secret CURSEFORGE_TOKEN).
 Exit code 0 = all fine, 1 = something is gone, 2 = could not check (no key, API down).
 Writes the result as Markdown to stdout and to $GITHUB_STEP_SUMMARY when set.
 """
@@ -115,7 +115,7 @@ def main():
     if cf_entries:
         key = os.environ.get('CF_API_KEY', '').strip()
         if not key:
-            fail_exit('environment variable CF_API_KEY is empty (GitHub secret missing?)')
+            fail_exit('environment variable CF_API_KEY is empty (GitHub secret CURSEFORGE_TOKEN missing?)')
         hdr = {'x-api-key': key}
         projects, files = {}, {}
         for ch in chunks({e['pid'] for e in cf_entries}):

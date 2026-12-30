@@ -34,7 +34,7 @@ Prism's "up to date" message does not notice mods that were deleted from CurseFo
 `tools/check_availability.py` asks the CurseForge API (Modrinth API for Modrinth entries) whether every
 project and file in `prism-index/` and `instance/shaderpacks/` still exists, is approved and may be
 distributed, and whether the required dependencies are still online. It needs the repository secret
-`CF_API_KEY` (a CurseForge API key). It runs
+`CURSEFORGE_TOKEN` (a CurseForge API key). It runs
 
 - as the first step of the "Make CurseForge pack" workflow, so nothing is built when a mod is gone,
 - every Monday and on demand as "Check mods are still online" (early warning),
