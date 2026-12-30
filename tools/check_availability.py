@@ -24,8 +24,24 @@ FILE_STATUS = {1: 'processing', 2: 'changes required', 3: 'under review', 5: 're
 REQUIRED = 3                           # CurseForge relationType 3 = required dependency
 
 
+def esc(t):
+    return str(t).replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+
+
+def esc_prop(t):
+    return esc(t).replace(':', '%3A').replace(',', '%2C')
+
+
+def summary(text):
+    if os.environ.get('GITHUB_STEP_SUMMARY'):
+        open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write(text + '\n')
+
+
 def fail_exit(msg):
+    """Exit 2 = the check itself could not run (no key, API refused, network). Says so loudly."""
+    print(f'::error title=Availability check could not run::{esc(msg)}')
     print(f'Cannot check: {msg}', file=sys.stderr)
+    summary(f'# Mod availability check\n\n## COULD NOT RUN (exit 2)\n\n{msg}\n\nThis is not a missing mod: the CurseForge API could not be queried.')
     sys.exit(2)
 
 
@@ -44,12 +60,19 @@ def http(url, body=None, headers=None):
             if e.code == 404:
                 return None
             if e.code in (401, 403):
-                fail_exit(f'{url} answered {e.code}; is the API key valid?')
+                fail_exit(f'{url} answered HTTP {e.code} {body_of(e)}. Is the secret CURSEFORGE_TOKEN a valid CurseForge API key?')
             if attempt == 2:
-                fail_exit(f'{url} answered {e.code}')
+                fail_exit(f'{url} answered HTTP {e.code} {body_of(e)}')
         except Exception as e:
             if attempt == 2:
                 fail_exit(f'{url}: {e}')
+
+
+def body_of(e):
+    try:
+        return e.read(300).decode('utf-8', 'replace').strip()
+    except Exception:
+        return ''
 
 
 def load_exclusions(path):
@@ -202,8 +225,9 @@ def main():
         out.append('')
     text = '\n'.join(out)
     print(text)
-    if os.environ.get('GITHUB_STEP_SUMMARY'):
-        open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write(text + '\n')
+    summary(text)
+    for label, why, needed in problems:
+        print(f'::error title=Mod unavailable: {esc_prop(label)}::{esc(why)}' + (f'. Needed by: {esc(", ".join(needed))}' if needed else ''))
     sys.exit(1 if problems else 0)
 
 
