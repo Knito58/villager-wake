@@ -1,0 +1,19 @@
+filename = 'placeholder-api-3.2.0-26.3.jar'
+name = 'Text Placeholder API'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'placeholder-api-3.2.0+26.3.jar'
+
+[download]
+hash = '4c455faa6333dbaef72cedbb91fe4a2a03176741'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10435879
+project-id = 1037459
