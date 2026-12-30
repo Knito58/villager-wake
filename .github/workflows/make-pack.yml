@@ -12,6 +12,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Gate: stop before anything is built if a mod or required dependency is gone from CurseForge.
+      - name: check mods are still online
+        env:
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+        run: python3 tools/check_availability.py
+
       - uses: actions/setup-go@v5
         with:
           go-version: stable
@@ -21,6 +27,9 @@ jobs:
 
       - name: make pack
         run: bash tools/make_pack.sh
+
+      - name: check manifest matches prism-index
+        run: python3 tools/check_manifest.py dist/villager-wake-*.zip prism-index instance/shaderpacks
 
       - name: commit pack
         run: |
