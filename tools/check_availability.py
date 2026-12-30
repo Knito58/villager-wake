@@ -5,7 +5,7 @@ pack whose manifest contains one. This script asks the CurseForge API (Modrinth 
 entries) about every pinned project and file, and about the required dependencies of each file.
 
 Usage: python3 tools/check_availability.py [folder ...] [--exclude tools/availability-exclude.txt]
-Defaults to prism-index and instance/shaderpacks. Needs the CurseForge API key in the environment variable CF_API_KEY (the workflows fill it from the secret CURSEFORGE_TOKEN).
+Defaults to prism-index and instance/shaderpacks. Needs the CurseForge API key in the environment variable CF_API_KEY (the workflows fill it from the repository secret CF_API_KEY).
 Exit code 0 = all fine, 1 = something is gone, 2 = could not check (no key, API down).
 Writes the result as Markdown to stdout and to $GITHUB_STEP_SUMMARY when set.
 """
@@ -60,7 +60,7 @@ def http(url, body=None, headers=None):
             if e.code == 404:
                 return None
             if e.code in (401, 403):
-                fail_exit(f'{url} answered HTTP {e.code} {body_of(e)}. Is the secret CURSEFORGE_TOKEN a valid CurseForge API key?')
+                fail_exit(f'{url} answered HTTP {e.code} {body_of(e)}. The secret CF_API_KEY must be an API key from console.curseforge.com (API keys), not the author upload token from authors.curseforge.com.')
             if attempt == 2:
                 fail_exit(f'{url} answered HTTP {e.code} {body_of(e)}')
         except Exception as e:
@@ -138,7 +138,7 @@ def main():
     if cf_entries:
         key = os.environ.get('CF_API_KEY', '').strip()
         if not key:
-            fail_exit('environment variable CF_API_KEY is empty (GitHub secret CURSEFORGE_TOKEN missing?)')
+            fail_exit('environment variable CF_API_KEY is empty (repository secret CF_API_KEY missing? It must be a key from console.curseforge.com)')
         hdr = {'x-api-key': key}
         projects, files = {}, {}
         for ch in chunks({e['pid'] for e in cf_entries}):
