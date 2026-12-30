@@ -195,7 +195,7 @@ def main():
             elif p.get('status') not in PROJECT_OK:
                 report(dpid, label, f'required dependency has status "{PROJECT_STATUS.get(p.get("status"), p.get("status"))}"', sorted(who))
             else:
-                warnings.append((label, 'required dependency is not in the Prism list (packwiz adds it, make_pack.sh removes it again)', sorted(who)))
+                warnings.append((label, 'is online', sorted(who)))
 
     for e in mr_entries:
         v = http(f'{MR}/v2/version/{e["fid"]}')
@@ -220,8 +220,9 @@ def main():
         out += [f'- {l}: {w}' + (f'. Needed by: {", ".join(n)}' if n else '') for l, w, n in excluded]
         out.append('')
     if warnings:
-        out += ['## Notes', '']
-        out += [f'- {l}: {w}. Needed by: {", ".join(n)}' for l, w, n in warnings]
+        out += ['## Dependencies outside the pack (informational, all online, not checked further)', '',
+                'CurseForge marks these as required for the mods named; they are not in prism-index, so they are not shipped.', '']
+        out += [f'- {l}. Marked required by: {", ".join(n)}' for l, w, n in warnings]
         out.append('')
     text = '\n'.join(out)
     print(text)
