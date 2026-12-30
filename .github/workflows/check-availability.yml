@@ -18,5 +18,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: check mods are still online
         env:
-          CF_API_KEY: ${{ secrets.CURSEFORGE_TOKEN }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
         run: python3 tools/check_availability.py
