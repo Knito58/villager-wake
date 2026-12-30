@@ -1,0 +1,26 @@
+filename = 'create-bubbleworks-fabric-26.3-1.3.0.jar'
+name = 'Create: Bubbleworks'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Create: Bubbleworks 1.3.0 (Fabric 26.3)'
+
+[download]
+hash = '14455cf19aef29e7bce335057d4e4267dfff8302'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10730575
+project-id = 1915857
+
+[[x-prismlauncher-dependencies]]
+addonId = '306612'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1346281'
+type = 'REQUIRED'
