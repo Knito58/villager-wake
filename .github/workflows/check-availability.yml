@@ -1,0 +1,22 @@
+name: Check mods are still online
+
+# Early warning: Prism's "up to date" does not notice mods that were deleted from CurseForge.
+# Runs every Monday and on demand. A red run means a mod or required dependency is gone;
+# the run summary names it and the mods that need it.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: check mods are still online
+        env:
+          CF_API_KEY: ${{ secrets.CURSEFORGE_TOKEN }}
+        run: python3 tools/check_availability.py

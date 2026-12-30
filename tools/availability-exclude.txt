@@ -1,0 +1,6 @@
+# CurseForge project ids that are known to be missing or unapproved and must not fail the check.
+# One per line: <project-id>   # who/why. They are reported separately in the output.
+# Billboard API is not approved on CurseForge and is left out of the pack on purpose. Billboard Engine
+# lists it only as an optional dependency, which the check ignores, so no entry is needed today.
+# If its project id ever shows up as a failure, add it here:
+# 1234567   # Billboard API, not approved on CF

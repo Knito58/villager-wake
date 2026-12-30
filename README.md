@@ -28,6 +28,22 @@ Shaders run on the official **Iris** (CurseForge project 455508,
 with Sodium. The default shader pack is Complementary Unbound; its settings are
 in `instance/shaderpacks/`.
 
+## Availability check
+
+Prism's "up to date" message does not notice mods that were deleted from CurseForge.
+`tools/check_availability.py` asks the CurseForge API (Modrinth API for Modrinth entries) whether every
+project and file in `prism-index/` and `instance/shaderpacks/` still exists, is approved and may be
+distributed, and whether the required dependencies are still online. It needs the repository secret
+`CURSEFORGE_TOKEN` (a CurseForge API key). It runs
+
+- as the first step of the "Make CurseForge pack" workflow, so nothing is built when a mod is gone,
+- every Monday and on demand as "Check mods are still online" (early warning),
+
+and `tools/check_manifest.py` compares the finished zip's manifest with `prism-index/` before the
+pack is committed. Projects that are missing on purpose go into `tools/availability-exclude.txt`
+(reported separately, they do not fail the check). Optional dependencies are ignored, which is why
+Billboard API needs no entry.
+
 ## Billboard API (manual download)
 
 Billboard API is not approved on CurseForge, so it is not in `prism-index/`
