@@ -10,7 +10,7 @@ jobs:
   make:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       # Gate: stop before anything is built if a mod or required dependency is gone from CurseForge.
       - name: check mods are still online
@@ -18,7 +18,7 @@ jobs:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
         run: python3 tools/check_availability.py
 
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v6
         with:
           go-version: stable
 
